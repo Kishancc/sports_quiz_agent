@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Vector DB data (regenerated automatically from data/sports_facts.json)
+chroma_db/*
+!chroma_db/.gitkeep
+
+# OS
+.DS_Store
